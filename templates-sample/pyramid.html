@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>ピラミッド図サンプル</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans JP", "Hiragino Sans", sans-serif;
+    background: #f8fafc;
+    padding: 48px;
+    width: 1280px;
+  }
+  .container {
+    background: white;
+    border-radius: 16px;
+    padding: 48px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+  }
+  h1 { font-size: 24px; color: #1e293b; margin-bottom: 40px; text-align: center; }
+  .pyramid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+  .tier {
+    padding: 24px 40px;
+    text-align: center;
+    border: 2px solid;
+    border-radius: 12px;
+    width: 100%;
+  }
+  .tier-title { font-size: 20px; font-weight: bold; margin-bottom: 6px; }
+  .tier-desc { font-size: 14px; color: #64748b; }
+  .top { width: 50%; background: linear-gradient(135deg, #ede9fe, #ddd6fe); border-color: #a78bfa; }
+  .top .tier-title { color: #5b21b6; }
+  .mid { width: 70%; background: linear-gradient(135deg, #dbeafe, #bfdbfe); border-color: #60a5fa; }
+  .mid .tier-title { color: #1e40af; }
+  .bot { width: 90%; background: linear-gradient(135deg, #dcfce7, #bbf7d0); border-color: #34d399; }
+  .bot .tier-title { color: #065f46; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>🏛️ 3層ピラミッドサンプル</h1>
+    <div class="pyramid">
+      <div class="tier top">
+        <div class="tier-title">🎯 最上位</div>
+        <div class="tier-desc">戦略・ビジョン</div>
+      </div>
+      <div class="tier mid">
+        <div class="tier-title">🧰 中間</div>
+        <div class="tier-desc">戦術・プロセス</div>
+      </div>
+      <div class="tier bot">
+        <div class="tier-title">🌱 基盤</div>
+        <div class="tier-desc">オペレーション・日常業務</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

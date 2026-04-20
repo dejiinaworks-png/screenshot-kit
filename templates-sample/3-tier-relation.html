@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>3層関係図サンプル</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans JP", "Hiragino Sans", sans-serif;
+    background: #f8fafc;
+    padding: 48px;
+    width: 1280px;
+  }
+  .container {
+    background: white;
+    border-radius: 16px;
+    padding: 48px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+  }
+  h1 {
+    font-size: 24px;
+    color: #1e293b;
+    margin-bottom: 32px;
+    text-align: center;
+  }
+  .layer {
+    border-radius: 12px;
+    padding: 24px 32px;
+    margin-bottom: 16px;
+    border: 2px solid transparent;
+  }
+  .layer-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 8px;
+  }
+  .layer-desc {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 12px;
+  }
+  .items { display: flex; gap: 8px; flex-wrap: wrap; }
+  .item {
+    background: rgba(255,255,255,0.8);
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-size: 13px;
+    color: #334155;
+  }
+  .top { background: linear-gradient(135deg, #dbeafe, #bfdbfe); border-color: #60a5fa; }
+  .top .layer-title { color: #1e40af; }
+  .mid { background: linear-gradient(135deg, #dcfce7, #bbf7d0); border-color: #34d399; }
+  .mid .layer-title { color: #065f46; }
+  .bot { background: linear-gradient(135deg, #fef3c7, #fde68a); border-color: #fbbf24; }
+  .bot .layer-title { color: #92400e; }
+  .arrow {
+    text-align: center;
+    font-size: 28px;
+    color: #94a3b8;
+    margin: -4px 0;
+  }
+  .icon { font-size: 24px; margin-right: 8px; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>🏗️ 3層構造サンプル</h1>
+
+    <div class="layer top">
+      <div class="layer-title"><span class="icon">👥</span>上位層</div>
+      <div class="layer-desc">広いスコープを扱う</div>
+      <div class="items">
+        <span class="item">要素A</span><span class="item">要素B</span><span class="item">要素C</span>
+      </div>
+    </div>
+
+    <div class="arrow">⬇</div>
+
+    <div class="layer mid">
+      <div class="layer-title"><span class="icon">🧰</span>中間層</div>
+      <div class="layer-desc">具体的な実装</div>
+      <div class="items">
+        <span class="item">部品1</span><span class="item">部品2</span><span class="item">部品3</span>
+      </div>
+    </div>
+
+    <div class="arrow">⬇</div>
+
+    <div class="layer bot">
+      <div class="layer-title"><span class="icon">📜</span>基盤層</div>
+      <div class="layer-desc">全体を支えるルール</div>
+      <div class="items">
+        <span class="item">ルール1</span><span class="item">ルール2</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
